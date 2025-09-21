@@ -1,0 +1,70 @@
+.footer-section{
+    background-color: black;
+    padding: 75px;
+    padding-bottom: 25px;
+}
+
+.footer-section h3{
+    color: white;
+    margin-bottom: 25px;
+}
+
+.footer-section .row{
+    margin-bottom: 25px;
+}
+
+.footer-section ul{
+    margin-bottom: 25px;
+}
+
+.footer-section ul li{
+    margin: 5px 0;
+}
+
+.footer-section ul li:hover > a{
+    color: blue;
+}
+
+.footer-section ul li a{
+    color: white;
+}
+
+.footer-section p{
+    color: white;
+    margin: 10px 0;
+}
+
+.footer-section .social-icons ul{
+    display: flex !important;
+}
+
+.footer-section .social-icons ul li{
+    padding: 10px;
+    background-color: white;
+    margin: 0 10px;
+    border-radius: 100%;
+    border: 1px solid white;
+}
+
+.footer-section .social-icons ul li:hover{
+    transition: .2s ease;
+    background-color: black;
+}
+
+.footer-section .social-icons ul li:hover > a{
+    color: white;
+}
+
+.footer-section .social-icons ul li a{
+    color: black;
+    margin: 5px;
+}
+
+.bottom-footer{
+    padding-top: 25px;
+    border-top: 1px solid lightgray;
+}
+
+.top-footer{
+    border-bottom: 1px solid lightgray;
+}

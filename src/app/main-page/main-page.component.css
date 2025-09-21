@@ -1,0 +1,453 @@
+.hero-section{
+    position: relative;
+}
+
+.myVideo {
+    position: relative;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.hero-section-text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.hero-section-text h1 {
+    color: white;
+    font-size: 6rem;
+}
+
+.hero-section-text h4 {
+    color: white;
+}
+
+/* ---------------------------- */
+
+.schools-section{
+    padding: 50px;
+}
+
+.school-card {
+    border: none;
+    border-radius: 0;
+    margin-bottom: 20px;
+}
+
+.school-card img {
+    height: 200px;
+}
+
+.school-card p {
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* ---------------------------- */
+
+.about-section-content {
+    background: url(../../assets/images/about.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: fill;
+    height: 150vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.about-section-text {
+    width: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 75px;
+}
+
+.about-section-text h1 {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.about-section-text p {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.button {
+    background-color: white;
+    padding: 10px 30px;
+    border-radius: 25px;
+    color: #bc1820;
+}
+
+.about-section-counter .counter-div {
+    padding: 25px;
+    background-color: white;
+}
+
+.about-section-counter .counter-div.t {
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.about-section-counter .counter-div h1 {
+    color: #bc1820;
+}
+
+.about-section-counter .counter-div p {
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* ---------------------------- */
+
+.alumni-section-content {
+    background-color: #bc1820;
+}
+
+.alumni-section-content-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.alumni-section-text {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.alumni-section-text h1 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.alumni-section-text p {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 35px;
+}
+
+.alumni-section-text button{
+    background-color: #2a2a2a;
+    padding: 10px 30px;
+    border-radius: 25px;
+    color: white;
+}
+
+.alumni-section-img img {
+    height: 100%;
+    width: 100%;
+}
+
+/* --------------------------------- */
+
+/* ------------------------------------- */
+
+.explore-section{
+    position: relative;
+    height: 100vh;
+}
+
+.explore-section-text{
+    height: 100%;
+    position: absolute;
+    width: 40%;
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%,-50%);
+    margin: auto 0;
+}
+
+.explore-section-text h1{
+    color: white;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.explore-section-text h3{
+    color: white;
+    margin-bottom: 20px;
+}
+
+.explore-section-text p{
+    color: white;
+    margin-bottom: 35px;
+}
+
+/* ------------------------------ */
+
+.companies-section{
+    position: relative;
+    padding: 50px;
+}
+
+.heading{
+    width: 100%;
+    text-align: center;
+    margin: 50px auto;
+    font-weight: 700;
+}
+
+.companies-section-card{
+    border-radius: 0;
+    margin: 20px 0;
+}
+
+/* ----------------------------------- */
+
+.video-section{
+    background: url('../../assets/images/image.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    padding: 100px;
+}
+
+.video-section-content{
+    background-color: rgba(0, 0, 0, 0.25);
+    height: 100%;
+    padding: 80px 0;
+}
+
+.video-section-content-div:first-child{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-section-content-div{
+    padding: 50px;
+}
+
+.video-section-content-div p i{
+    color: white;
+    font-size: 5rem;
+}
+
+.video-section-content-div h1{
+    color: white;
+    margin-bottom: 25px;
+}
+
+.video-section-content-div p{
+    color: white;
+    font-size: 1.1rem;
+}
+
+/* -------------------------------- */
+
+.campus-section-card{
+    border: none;
+    border-radius: 0;
+    padding: 10px;
+}
+
+.campus-section-card h3{
+    margin: 20px 0;
+}
+
+.campus-section-card p{
+    font-size: .8rem;
+}
+
+.know-more-btn{
+     color: #bc1820;                                       
+     margin: 10px 0;
+     font-size: 1.1rem;
+     font-weight: 500;
+}
+
+.know-more-btn:hover{
+    color: blue;
+}
+
+/* ------------------------------------ */
+
+.sports-section{
+    background-color: #f2f2f2;
+    padding: 50px;
+}
+
+.sports-section-card{
+    position: relative;   
+    border: none;
+    border-radius: 0;                         
+}
+
+.sports-section-card-text{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin: 25px;
+}
+
+.sports-section-card.big > img{
+    height: 500px;
+}
+
+.sports-section-card.small > img{
+    height: 250px;
+}
+
+.sports-section-card-text h3{
+    color: white;
+}
+
+.sports-section-card-text p{
+    color: white;
+    margin: 10px 0;
+}
+
+/* -------------------------------- */
+
+.achievements-section{
+    padding: 50px;
+}
+
+.achievements-section-card{
+    border: none;
+    border-radius: 0;
+}
+
+.achievements-section-card img{
+    height: 300px;
+    width: 100%;
+}
+
+.achievements-section-card-text{
+    background-color: #bc1820;
+    padding: 25px !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 300px;
+}
+
+.achievements-section-card-text p{
+    color: white;
+    font-size: 0.9rem;
+}
+
+.achievements-section-card-text .know-more-btn{
+    color: white;
+}
+
+/* ------------------------------------ */
+
+.galgotians-section{
+    padding: 50px;
+    background-color: #f2f2f2;
+}
+
+.galgotians-section-card{
+    border: none;
+    border-radius: 0;
+    background-color: #f2f2f2;
+}
+
+.galgotians-section-card img{
+    border: 2px solid #bc1820;
+    margin-bottom: 20px;
+}
+
+.galgotians-section-card p{
+    font-size: .9rem;
+}
+
+/* ------------------------------ */
+
+.media-section{
+    padding: 50px;
+}
+
+.media-section-card{
+    border-radius: 0;
+}
+
+/* ------------------------------------- */
+
+.newsandevents-section{
+    background-color: #f2f2f2;
+    padding: 50px;
+}
+
+.newsandevents-section-card{
+    border: none;
+    border-radius: 0;
+    height: 500px;
+    margin: 20px 0;
+}
+
+.newsandevents-section-card img{
+    height: 250px;
+}
+
+.newsandevents-section-card .events{
+    color: #bc1820;
+    margin: 10px 25px;
+}
+
+.newsandevents-section-card p{
+    margin: 0 25px;
+}
+
+/* ============================= */
+
+@media screen and (max-width:1200px) {
+
+}
+
+@media screen and (max-width:992px) {
+
+}
+
+@media screen and (max-width:768px) {
+    .about-section-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        height: auto;
+        padding: 50px;
+    }
+
+    .about-section-text {
+        width: 75%;
+        padding: 25px;
+        margin-bottom: 50px;
+    }
+
+    .about-section-counter{
+        width: 75%;
+    }
+
+    .alumni-section-content-row{
+        flex-direction: column;
+    }
+
+    .alumni-section-text{
+        margin: 50px 0;
+    }
+
+    .alumni-section-content-row img{
+        margin-top: 50px;
+    }
+}
+
+@media screen and (max-width:576px) {
+
+}
